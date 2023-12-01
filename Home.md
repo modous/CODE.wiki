@@ -24,3 +24,12 @@ export default function MyApp({ Component, pageProps }) {
   );
 }
 ```
+
+```css
+.header{
+    margin-top: 0px;
+    font-size: 36px;
+}
+```
+
+Ik heb gebruik gemaakt van deze link voor de juiste font grootte van bijvoorbeeld mijn header: https://www.wix.com/studio/blog/font-size#:~:text=Headings%20%2D%20The%20headings%20should%20be,use%20around%2035px%20for%20headings.
