@@ -3,6 +3,9 @@ Welcome to the CODE wiki!
 
 # Bouwen
 
+Ik heb deze blog gebruikt voor het implementeren van de font in het Nextjs Framework:
+https://shipsaas.com/blog/how-to-add-font-in-nextjs
+
 Ik gebruik mijn _app.js bestand om mijn font te definiëren. ook koppel ik mijn global.css bestand hieraan zodat ik de css van mijn body en html elementen daar kan gebruiken:
 
 ```js
