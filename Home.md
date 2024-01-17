@@ -65,3 +65,29 @@ Ook Heeft Krijn mij gevraagd waarom ik een een button importeer uit Nextjs of ee
             </li>
 ```
 
+
+Nu even naar de styling. In Nextjs gebruik je className={name} om een class naam aan te maken. De class moet wel geïmporteerd worden om hem als css element te gebruiken. Hieronder kan je zien hoe ik dat met mijn button component doe. Mijn style map heet ook iets anders dan wat je normaal zou noemen, namelijk: Button.module.css 
+
+<img width="470" alt="image" src="https://github.com/modous/CODE/assets/34092733/28db9595-50fb-4c1b-9e24-ba51b372223d">
+
+Als voorbeeld heb ik nu 3 classes geïmporteerd "Pink" "Blue" en "Black" voor deze ene button heb ik nu dus 3 verschillende classes waartussen ik snel kan verwisselen als ik wil. Ik gebruik nu alleen de "Black" class dus de andere classes zijn uitgeschakeld. 
+
+Ook zie je dat ik met props werk. Props en children zijn in principe hetzelfde alleen anders verwoord. Je gebruikt de props element om verschillende buttons te maken met allemaal andere properties/classes. Ik verander nu elke keer de inhoud van de onClick door middel van: onClick={props.onClick}
+
+```html
+export default function Home() {
+  return (
+    <>
+      <Layout>
+        <p>wa</p>
+        <Button onClick={() => alert("Dit is Alert nummer 1")}>klik</Button>
+        <Button onClick={() => alert("Dit is een andere alert")}>
+          niet klikken
+        </Button>
+      </Layout>
+    </>
+  );
+}
+```
+
+Zoals je ziet kan ik door die prop nu 2 keer een onClick hebben op 2 verschillende buttons met allebij een andere resultaat wanneer er op geklikt wordt.  
