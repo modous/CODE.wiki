@@ -44,7 +44,33 @@ Zo ziet mijn bestanden layout er nu uit:
 
 Zoals je ziet werk ik met components en is er een layout pagina. In de layout pagina kan je zoals de naam het al zegt mijn layout van elke pagina vinden. Hier is mijn header en footer bijvoorbeeld te vinden. Ik heb ervoor gezorgd dat de content van elke pagina in de main komt met de layout eromheen door gebruik te maken van children. Zo ziet de layout er uit:
 
-<img width="416" alt="image" src="https://github.com/modous/CODE/assets/34092733/1b5c4986-55e0-438c-b33c-38ade9e345ad">
+```html
+export default function Layout({ children }) {
+  return (
+    <>
+      <header className={styles.Header}>
+        <Link href="/">
+          <img
+            className={styles.Logo}
+            width="100"
+            height="50"
+            src="/CodeBlack.png"
+            alt="Code logo"
+          />
+        </Link>
+
+        <DropDownMenu />
+      </header>
+      <main>{children}</main>
+      <footer>
+        <a href="https://zakka.dev" target="__blank">
+          My homepage
+        </a>
+      </footer>
+    </>
+  );
+}
+```
 
 Zoals je ziet gebruik ik ook de Link element. Dit is normaal een a href maar in Nextjs wordt het op deze manier gebruikt. 
 
