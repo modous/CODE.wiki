@@ -129,3 +129,16 @@ export default function Home() {
 ```
 
 Zoals je ziet kan ik door die prop nu 2 keer een onClick hebben op 2 verschillende buttons met allebij een andere resultaat wanneer er op geklikt wordt.  
+
+# Testen
+
+Ryan had een probleem met fast refresh van zijn website. Dus dat wanneer hij iets had aangepast aan zijn code dat hij de website handmatig moest refreshen i.p.v. dat dit automatisch gebeurd. Ik heb toen op internet 2 blogs kunnen vinden over hoe fast refresh werkt en wat mogelijke oplossingen konden zijn: https://blog.logrocket.com/7-common-next-js-hmr-issues/#:~:text=There%20are%20two%20actions%20that,set%20up%20in%20the%20file
+
+https://medium.com/@devdo/how-to-enable-fast-refresh-in-next-js-6b6d55f9d13f
+
+<img width="756" alt="image" src="https://github.com/modous/CODE/assets/34092733/6f739034-8229-4e48-ae11-5879a56c43eb">
+
+<img width="560" alt="image" src="https://github.com/modous/CODE/assets/34092733/c68be7f5-e44f-4a04-bf7d-ee9e3115f6f1">
+
+Voor Ryan was het voldoende om de .next file te verwijderen. 
+
