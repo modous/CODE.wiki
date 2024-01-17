@@ -68,7 +68,19 @@ Ook Heeft Krijn mij gevraagd waarom ik een een button importeer uit Nextjs of ee
 
 Nu even naar de styling. In Nextjs gebruik je className={name} om een class naam aan te maken. De class moet wel geïmporteerd worden om hem als css element te gebruiken. Hieronder kan je zien hoe ik dat met mijn button component doe. Mijn style map heet ook iets anders dan wat je normaal zou noemen, namelijk: Button.module.css 
 
-<img width="470" alt="image" src="https://github.com/modous/CODE/assets/34092733/28db9595-50fb-4c1b-9e24-ba51b372223d">
+```html
+import { pink, blue, black } from "./Button.module.css";
+
+//export default function Button({children, onClick})
+export default function Button(props) {
+  return (
+    <button className={black} onClick={props.onClick}>
+      {props.children}
+    </button>
+  );
+}
+
+```
 
 Als voorbeeld heb ik nu 3 classes geïmporteerd "Pink" "Blue" en "Black" voor deze ene button heb ik nu dus 3 verschillende classes waartussen ik snel kan verwisselen als ik wil. Ik gebruik nu alleen de "Black" class dus de andere classes zijn uitgeschakeld. 
 
