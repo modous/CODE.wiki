@@ -37,6 +37,22 @@ export default function MyApp({ Component, pageProps }) {
 
 Ik heb gebruik gemaakt van deze link voor de juiste font grootte van bijvoorbeeld mijn header: https://www.wix.com/studio/blog/font-size#:~:text=Headings%20%2D%20The%20headings%20should%20be,use%20around%2035px%20for%20headings.
 
+In nextjs wordt in plaats van class attribuut className gebruikt. Ook worden buttons en images geïmporteerd. Zo heet een img dus IMAGE en button krijgt een hoofdletter. Ik gebruik pages in plaats van de app.router omdat dit minder ingewikkeld is en ik het overzichtelijker vind.
+Zo ziet mijn bestanden layout er nu uit:
+
+<img width="256" alt="image" src="https://github.com/modous/CODE/assets/34092733/3caa1ae3-3d9a-4323-a664-7976765320bb">
+
+Zoals je ziet werk ik met components en is er een layout pagina. In de layout pagina kan je zoals de naam het al zegt mijn layout van elke pagina vinden. Hier is mijn header en footer bijvoorbeeld te vinden. Ik heb ervoor gezorgd dat de content van elke pagina in de main komt met de layout eromheen door gebruik te maken van children. Zo ziet de layout er uit:
+
+<img width="416" alt="image" src="https://github.com/modous/CODE/assets/34092733/1b5c4986-55e0-438c-b33c-38ade9e345ad">
+
+Zoals je ziet gebruik ik ook de Link element. Dit is normaal een a href maar in Nextjs wordt het op deze manier gebruikt. 
+
+Zoals je ziet wrap ik mijn content van mijn index.js met de layout die ik heb aangemaakt. Alles wat in de layout zit dat kan je zien als children die je in de layout component ziet, dit zit allemaal dus nu in de "main":
+
+<img width="440" alt="image" src="https://github.com/modous/CODE/assets/34092733/d88b7bd3-a4bb-4808-b9e3-d12e2a8312b8">
+
+
 Ook Heeft Krijn mij gevraagd waarom ik een een button importeer uit Nextjs of een <IMAGE> gebruik in plaats van een normale img. Ik ben dit toen na gaan vragen aan programmeurs die tijdens de stagemarkt gekomen waren. Zei vertelden dat het bijna niet uit maakte op gebied van performance en dat dat de manier is in Nextjs. Ik heb gekozen om het op de manier van Krijn te doen omdat ik geen positief punt zag om het op de nextjs manier te doen:
 
 ```html
@@ -48,3 +64,4 @@ Ook Heeft Krijn mij gevraagd waarom ik een een button importeer uit Nextjs of ee
               06 8212217
             </li>
 ```
+
